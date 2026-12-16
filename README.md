@@ -83,7 +83,7 @@ Contains the network utility functions used to detect network information, colle
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/netguard-network-monitor.git
+git clone https://github.com/vidhipatel2327/netguard-network-monitor.git
 cd netguard-network-monitor
 ```
 
